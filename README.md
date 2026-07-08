@@ -41,7 +41,7 @@ ML Libraries: Pandas, Numpy, Scikit-Learn, XGBoost, Matplotlib
 
 Clone the repository:
 
-git clone https://github.com/YourUsername/LLMs-on-Structured-Data.git
+git clone https://github.com/aryanborhade/LLMs-on-Structured-Data.git
 cd LLMs-on-Structured-Data
 
 
