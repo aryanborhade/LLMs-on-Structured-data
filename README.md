@@ -10,7 +10,7 @@ Click below link to watch a full walkthrough of the system processing a live dat
 
 💡 The Problem It Solves
 
-The Manual Bottleneck: Traditional Data Science workflows (preprocessing, EDA, and model tuning) take 8 to 10 days of repetitive manual coding.
+The Manual Bottleneck: Traditional Data Science workflows (preprocessing, EDA, model training and evaluation) take 8 to 10 days of repetitive manual coding.
 
 The Context Window Trap: Directly feeding massive structured datasets (like CSVs or SQL databases) into LLMs is impossible due to strict token limits and                               context window restrictions. It also poses severe data privacy and hallucination risks.
 
