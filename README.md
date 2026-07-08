@@ -1,4 +1,5 @@
 📊 LLMs on Structured Data
+
 An end-to-end automated Machine Learning and analytics platform powered by LLMs. This system accepts raw tabular CSV datasets and autonomously orchestrates data preprocessing, exploratory analysis, target detection, model execution, and comprehensive evaluation.
 
 📺 Project Demonstration
@@ -11,17 +12,17 @@ Click below link to watch a full walkthrough of the system processing a live dat
 
 The Manual Bottleneck: Traditional Data Science workflows (preprocessing, EDA, and model tuning) take 8 to 10 days of repetitive manual coding.
 
-The Context Window Trap: Directly feeding massive structured datasets (like CSVs or SQL databases) into LLMs is impossible due to strict token limits and context window restrictions. It also poses severe data privacy and hallucination risks.
+The Context Window Trap: Directly feeding massive structured datasets (like CSVs or SQL databases) into LLMs is impossible due to strict token limits and                               context window restrictions. It also poses severe data privacy and hallucination risks.
 
-The Agentic Solution: Instead of sending the data to the LLM, this architecture sends the metadata. The LLM acts as a reasoning agent, generating the necessary Python code. The code is then executed locally. This entirely bypasses context limits, solves the token problem, and reduces an 8-day task to seconds.
+The Agentic Solution: Instead of sending the data to the LLM, this architecture sends the metadata. The LLM acts as a reasoning agent, generating the                                necessary Python code. The code is then executed locally. This entirely bypasses context limits, solves the token problem, and reduces                         an 8-day task to seconds.
 
-Model Agnostic Flexibility: The architecture is designed to be flexible. You can easily swap the API key to use paid models (OpenAI, Gemini, Anthropic) or local open-source models (via Ollama) depending on enterprise privacy and budget requirements.
+Model Agnostic Flexibility: The architecture is designed to be flexible. You can easily swap the API key to use paid models (OpenAI, Gemini, Anthropic) or                                 local open-source models (via Ollama) depending on enterprise privacy and budget requirements.
 
 🚀 Features
 
 Modular Architecture: Clean separation of concerns with a centralized orchestration pipeline (pipeline.py) routing data to specialized phase modules.
 
-Safe State Management: Utilizes Python's exec() within isolated namespaces (execution_globals) and captures stdout buffers to safely evaluate dynamically generated LLM code.
+Safe State Management: Utilizes Python's exec() within isolated namespaces (execution_globals) and captures stdout buffers to safely evaluate dynamically                             generated LLM code.
 
 Interactive UI: Built with Streamlit for a clean, tabbed interface to review execution logs, generated code, and final results.
 
@@ -42,8 +43,8 @@ ML Libraries: Pandas, Numpy, Scikit-Learn, XGBoost, Matplotlib
 Clone the repository:
 
 git clone https://github.com/aryanborhade/LLMs-on-Structured-Data.git
-cd LLMs-on-Structured-Data
 
+cd LLMs-on-Structured-Data
 
 Install dependencies:
 
