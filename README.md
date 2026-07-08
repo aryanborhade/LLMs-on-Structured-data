@@ -2,9 +2,9 @@
 An end-to-end automated Machine Learning and analytics platform powered by LLMs. This system accepts raw tabular CSV datasets and autonomously orchestrates data preprocessing, exploratory analysis, target detection, model execution, and comprehensive evaluation.
 
 📺 Project Demonstration
+Click below link to watch a full walkthrough of the system processing a live dataset, evaluating models, and generating the final HTML report.
 
-
-Click play below to watch a full walkthrough of the system processing a live dataset, evaluating models, and generating the final HTML report.
+[https://github.com/user-attachments/assets/b9fffdb3-85f2-4fef-a666-47992558c6bf](url)
 
 💡 The Problem It Solves
 
